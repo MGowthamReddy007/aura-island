@@ -1,0 +1,59 @@
+/* Aura Island Design System Tokens (Part B, Phase 4) */
+:root {
+  /* Palette */
+  --aura-primary: #7C6CFF;
+  --aura-secondary: #2FE0C5;
+  --aura-bg: #0A0C12;
+  --aura-surface: #161A26;
+  --aura-surface-glass: rgba(22, 26, 38, 0.72);
+  --aura-border: rgba(255, 255, 255, 0.10);
+  --aura-border-strong: rgba(255, 255, 255, 0.18);
+
+  /* Text */
+  --aura-text-primary: #F3F5FA;
+  --aura-text-secondary: #A6B0C3;
+  --aura-text-muted: #707A8E;
+
+  /* Status & Data */
+  --aura-health-good: #3DDC97;
+  --aura-health-notice: #FFB84D;
+  --aura-error: #FF5C6C;
+  --aura-graph-line: #7C6CFF;
+  --aura-graph-fill: rgba(124, 108, 255, 0.20);
+
+  /* Typography Scale */
+  --aura-font-sans: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --aura-text-display: 28px;
+  --aura-text-title: 20px;
+  --aura-text-body: 14px;
+  --aura-text-caption: 12px;
+  --aura-text-micro: 11px;
+
+  /* 8pt Spacing System */
+  --aura-space-1: 4px;
+  --aura-space-2: 8px;
+  --aura-space-3: 16px;
+  --aura-space-4: 24px;
+  --aura-space-5: 32px;
+  --aura-space-6: 48px;
+
+  /* Radii & Motion */
+  --aura-radius-pill: 9999px;
+  --aura-radius-lg: 22px;
+  --aura-radius-md: 14px;
+  --aura-radius-sm: 10px;
+  --aura-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --aura-duration-expand: 220ms;
+  --aura-duration-ring: 600ms;
+}
+
+.aura-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --aura-duration-expand: 1ms;
+    --aura-duration-ring: 1ms;
+  }
+}

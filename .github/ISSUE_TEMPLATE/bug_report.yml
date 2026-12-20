@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Aura Island
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Aura Island
+        2. Hover/click ...
+        3. See error
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Windows 11 24H2, DPI 125%, Aura Island v0.1.0"
+    validations:
+      required: true

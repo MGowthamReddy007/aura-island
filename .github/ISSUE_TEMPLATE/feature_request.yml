@@ -1,0 +1,26 @@
+name: Feature Request
+description: Suggest an improvement or new widget for Aura Island
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to see?
+      description: Explain the feature and how it helps your workflow.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Notch / Animations / Themes
+        - System Controls
+        - Music & Lyrics
+        - Timer & Reminders
+        - Clipboard / Notes / Links
+        - Weather / Water / Screen Time
+        - Supabase Cloud Backup
+        - AI Agent / Ask
+        - Installer / Build

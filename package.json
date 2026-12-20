@@ -1,0 +1,17 @@
+{
+  "name": "aura-island",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.9",
+  "scripts": {
+    "dev:desktop": "pnpm --filter @aura-island/desktop tauri dev",
+    "build:desktop": "pnpm --filter @aura-island/desktop tauri build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}
