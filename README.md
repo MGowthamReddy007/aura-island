@@ -1,6 +1,37 @@
-# Aura Island (System Edition)
+<div align="center">
+  <img src="./apps/desktop/src-tauri/icons/aura-island-logo-1024.png" alt="Aura Island logo" width="96" height="96" />
+  <h1>Aura Island (System Edition)</h1>
+  <p>A lightweight, open-source, dark-glass Dynamic Island overlay for Windows 11 built with <strong>Tauri 2</strong>, <strong>Rust</strong>, and <strong>React + TypeScript</strong>.</p>
 
-A lightweight, open-source, dark-glass Dynamic Island overlay for Windows 11 built with **Tauri 2**, **Rust**, and **React + TypeScript**.
+  <p>
+    <a href="https://github.com/MGowthamReddy007/aura-island/releases/latest">
+      <img src="https://img.shields.io/badge/Install_for_Windows-.exe_%2F_.msi-7C6CFF?style=for-the-badge&logo=windows11&logoColor=white" alt="Install Aura Island for Windows" />
+    </a>
+    <a href="https://github.com/MGowthamReddy007/aura-island/releases">
+      <img src="https://img.shields.io/github/v/release/MGowthamReddy007/aura-island?style=for-the-badge&color=22D3EE&label=Latest" alt="Latest Release" />
+    </a>
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" />
+    </a>
+  </p>
+
+  <p>
+    <a href="https://github.com/MGowthamReddy007/aura-island/releases/latest"><strong>⬇ Download & Install (Windows 10/11)</strong></a>
+    ·
+    <a href="https://github.com/MGowthamReddy007/aura-island/actions">Build Status</a>
+    ·
+    <a href="https://github.com/MGowthamReddy007/aura-island/issues">Report a Bug</a>
+  </p>
+</div>
+
+## Install Aura Island
+
+1. Click **[⬇ Download & Install (Windows 10/11)](https://github.com/MGowthamReddy007/aura-island/releases/latest)**.
+2. Under **Assets**, download either the **`_x64-setup.exe`** (recommended) or **`.msi`** installer.
+3. Run the installer. *(If Windows SmartScreen warns about an unsigned open-source app, click **More info → Run anyway**.)*
+4. Launch **Aura Island** — hover the top-center notch to open, move away to minimize, or press `Alt+Shift+Space` anytime.
+
+> **100% local on your laptop:** Aura Island has zero developer-hosted servers or telemetry. Weather, lyrics, AI agent, and Supabase Cloud Backup are direct optional connections.
 
 ## What's Included (`v0.1.0`)
 
